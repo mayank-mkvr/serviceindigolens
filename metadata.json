@@ -1,0 +1,6 @@
+{
+  "name": "IndigoLens Ads — AI Commercials Agency",
+  "description": "Studio-grade AI generated commercials, conversion scripts, and full-funnel ad packages for D2C brands, coaches, SaaS startups, creators, and local businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
